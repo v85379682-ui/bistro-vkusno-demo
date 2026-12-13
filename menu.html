@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142f25">
+<meta name="description" content="Демонстрационное меню Bistro & Vkusno. Блюда и цены примерные.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'self'; upgrade-insecure-requests">
+<title>Меню — Bistro & Vkusno</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head><body id="top"><a class="skip" href="#main">К содержимому</a>
+<div class="ribbon"><i></i> Демоверсия сайта · меню и данные требуют подтверждения</div>
+<header class="header" id="top">
+<a class="brand" href="index.html"><span class="brand-mark">b<span>&</span>v</span><span class="brand-name">bistro <em>&</em> vkusno<small>СТОЛОВАЯ · КУЛИНАРИЯ</small></span></a>
+<button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav" type="button"><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Основная навигация">
+<a href="index.html" >Главная</a><a href="menu.html" aria-current="page">Меню</a><a href="about.html" >О нас</a><a href="contacts.html" >Контакты</a>
+</nav>
+<a class="header-cta" href="menu.html">Наше меню <span>↗</span></a>
+</header><main id="main"><section class="page-hero"><div><p class="eyebrow green">02 / МЕНЮ</p><h1>Выбирайте<br>по <em>аппетиту.</em></h1><p>Сытный обед, лёгкая закуска или любимый напиток — собрали всё в одном месте.</p><div class="crumb"><a href="index.html">Главная</a><span>/</span><b>Меню</b></div></div><div class="page-art"><img src="assets/dish-main.svg" alt="Иллюстрация горячего блюда"><span>ХОРОШИЙ ДЕНЬ НАЧИНАЕТСЯ С ОБЕДА</span></div></section>
+<section class="menu-page wrap"><div class="section-top"><div><p class="eyebrow green">ПРИМЕР МЕНЮ</p><h2>Что вам <em>сегодня?</em></h2></div><p class="top-copy">Фильтруйте категории, чтобы быстрее найти нужное. Фактическое меню и стоимость позиций будут добавлены после согласования.</p></div>
+<div class="filters" role="group" aria-label="Фильтр меню"><button class="filter active" data-filter="all" aria-pressed="true">Всё</button><button class="filter" data-filter="lunch" aria-pressed="false">Обеды</button><button class="filter" data-filter="snack" aria-pressed="false">Закуски</button><button class="filter" data-filter="drink" aria-pressed="false">Напитки</button></div>
+<div class="dish-grid">
+<article class="dish" data-category="lunch"><div class="dish-img"><img src="assets/dish-soup.svg" alt="Суп дня" loading="lazy"><span>01</span></div><div class="dish-copy"><div><h3>Суп дня</h3><b>от 220 ₽</b></div><p>Тёплый, ароматный и по-домашнему уютный.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="lunch"><div class="dish-img"><img src="assets/dish-main.svg" alt="Горячее блюдо" loading="lazy"><span>02</span></div><div class="dish-copy"><div><h3>Горячее с гарниром</h3><b>от 340 ₽</b></div><p>Сытное блюдо с гарниром на выбор.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="lunch"><div class="dish-img"><img src="assets/dish-main.svg" alt="Обеденный набор" loading="lazy"><span>03</span></div><div class="dish-copy"><div><h3>Обеденный набор</h3><b>от 490 ₽</b></div><p>Пример комплексного обеда на каждый день.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="snack"><div class="dish-img"><img src="assets/dish-salad.svg" alt="Свежий салат" loading="lazy"><span>04</span></div><div class="dish-copy"><div><h3>Свежий салат</h3><b>от 190 ₽</b></div><p>Овощи, зелень и лёгкая заправка.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="snack"><div class="dish-img"><img src="assets/dish-bakery.svg" alt="Выпечка" loading="lazy"><span>05</span></div><div class="dish-copy"><div><h3>Выпечка дня</h3><b>от 120 ₽</b></div><p>Небольшое удовольствие к обеду или чаю.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="drink"><div class="dish-img"><img src="assets/dish-coffee.svg" alt="Чашка кофе" loading="lazy"><span>06</span></div><div class="dish-copy"><div><h3>Кофе</h3><b>от 150 ₽</b></div><p>Ароматный напиток для приятной паузы.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+<article class="dish" data-category="drink"><div class="dish-img"><img src="assets/dish-drink.svg" alt="Напиток" loading="lazy"><span>07</span></div><div class="dish-copy"><div><h3>Домашний напиток</h3><b>от 100 ₽</b></div><p>Освежающее дополнение к любимому блюду.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div></article>
+</div><aside class="notice"><b>✳</b><p><strong>Важно:</strong> все позиции и цены на этой странице условные. Они не являются актуальным меню Bistro & Vkusno и будут заменены на информацию от заведения.</p></aside></section>
+<section class="mini-cta"><div><p class="eyebrow pale">ЕСТЬ ВОПРОСЫ?</p><h2>Мы на связи<br><em>и будем рады помочь.</em></h2></div><a class="btn btn-lime" href="contacts.html">Контакты ↗</a></section></main><footer class="footer"><div class="footer-main">
+<a class="brand brand-footer" href="index.html"><span class="brand-mark">b<span>&</span>v</span><span class="brand-name">bistro <em>&</em> vkusno<small>СТОЛОВАЯ · КУЛИНАРИЯ</small></span></a>
+<p>Вкусно поесть. Хорошо провести время.</p><nav aria-label="Навигация в подвале"><a href="menu.html">Меню</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></nav><a class="to-top" href="#top">Наверх ↑</a>
+</div><div class="footer-bottom"><span>© Bistro & Vkusno · демонстрационный макет</span><span>Блюда, цены и сведения указаны для примера</span></div></footer></body></html>
