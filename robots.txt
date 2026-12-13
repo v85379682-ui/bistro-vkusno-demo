@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://v85379682-ui.github.io/bistro-vkusno-demo/sitemap.xml
