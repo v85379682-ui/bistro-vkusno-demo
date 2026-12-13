@@ -1,17 +1,15 @@
 (() => {
   "use strict";
-
-  const toggle = document.querySelector(".menu-toggle");
-  const nav = document.querySelector("#site-nav");
+  const toggle = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#nav");
 
   if (toggle && nav) {
     toggle.addEventListener("click", () => {
-      const expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      toggle.setAttribute("aria-label", expanded ? "Открыть меню" : "Закрыть меню");
-      nav.classList.toggle("is-open", !expanded);
+      const open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.setAttribute("aria-label", open ? "Открыть меню" : "Закрыть меню");
+      nav.classList.toggle("is-open", !open);
     });
-
     nav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         nav.classList.remove("is-open");
@@ -22,19 +20,17 @@
   }
 
   const filters = document.querySelectorAll(".filter");
-  const cards = document.querySelectorAll(".dish-card");
-
+  const dishes = document.querySelectorAll(".dish");
   filters.forEach((filter) => {
     filter.addEventListener("click", () => {
       const category = filter.dataset.filter;
-      filters.forEach((item) => {
-        const active = item === filter;
-        item.classList.toggle("is-active", active);
-        item.setAttribute("aria-pressed", String(active));
+      filters.forEach((button) => {
+        const active = button === filter;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
       });
-
-      cards.forEach((card) => {
-        card.hidden = category !== "all" && card.dataset.category !== category;
+      dishes.forEach((dish) => {
+        dish.hidden = category !== "all" && dish.dataset.category !== category;
       });
     });
   });
