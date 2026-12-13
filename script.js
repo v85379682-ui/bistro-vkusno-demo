@@ -19,7 +19,7 @@
     });
   }
 
-  const filters = document.querySelectorAll(".filter");
+  document.addEventListener("keydown", (event) => {\n    if (event.key === "Escape" && toggle && nav && nav.classList.contains("is-open")) {\n      nav.classList.remove("is-open");\n      toggle.setAttribute("aria-expanded", "false");\n      toggle.setAttribute("aria-label", "Открыть меню");\n      toggle.focus();\n    }\n  });\n\n  const filters = document.querySelectorAll(".filter");
   const dishes = document.querySelectorAll(".dish");
   filters.forEach((filter) => {
     filter.addEventListener("click", () => {
