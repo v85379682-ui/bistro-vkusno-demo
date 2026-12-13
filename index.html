@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d31">
+  <meta name="description" content="Демонстрационный сайт Bistro & Vkusno — меню, атмосфера и информация для гостей.">
+  <title>Bistro & Vkusno — обед, который делает день лучше</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="demo-bar">
+    <span class="demo-bar__dot" aria-hidden="true"></span>
+    Демоверсия сайта · тексты, меню и цены пока примерные
+    <a href="#contacts">Оставить комментарий <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Bistro & Vkusno — главная">
+      <span class="brand__symbol" aria-hidden="true">b<span>&</span>v</span>
+      <span class="brand__name">bistro <i>&</i> vkusno<small>СТОЛОВАЯ · КУЛИНАРИЯ</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#features">Наш подход</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a class="header-link" href="#menu">Что сегодня вкусного? <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__line"></span> ВРЕМЯ ВКУСНОГО ПЕРЕРЫВА</p>
+        <h1>Обед, который<br>делает день <em>лучше.</em></h1>
+        <p class="hero__lead">Любимые блюда, щедрые порции и уютная атмосфера. Загляните на обед — будем рады видеть вас.</p>
+        <div class="hero__actions">
+          <a class="button button--dark" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a>
+          <a class="simple-link" href="#about">Немного о нас <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero__stamp">
+          <span class="hero__stamp-icon" aria-hidden="true">✳</span>
+          <span>Хорошая еда.<br><b>Хорошее настроение.</b></span>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <div class="hero__art-backdrop"></div>
+        <img class="hero__illustration" src="assets/hero-table.svg" alt="Иллюстрация вкусного обеда на столе">
+        <div class="hero-note"><span>СДЕЛАНО С ЗАБОТОЙ</span><strong>и любовью<br>к простым вещам</strong></div>
+        <div class="hero__art-caption"><span>01 — ВКУСНО КАЖДЫЙ ДЕНЬ</span><span>↓</span></div>
+      </div>
+
+      <div class="hero__bottom">
+        <span>ПРОСТО · СЫТНО · ПО-ДОМАШНЕМУ</span>
+        <span>ЛИСТАЙТЕ, ЧТОБЫ ПОЗНАКОМИТЬСЯ</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-label"><span>01</span> / О НАС</div>
+      <div class="intro__title">
+        <p class="eyebrow eyebrow--green">МЕСТО ДЛЯ ВКУСНОГО ПЕРЕРЫВА</p>
+        <h2>Иногда для<br>счастья нужен<br>просто <em>обед.</em></h2>
+      </div>
+      <div class="intro__text">
+        <p class="intro__lead">Bistro & Vkusno — место, где можно ненадолго остановиться, вкусно поесть и продолжить день с хорошим настроением.</p>
+        <p>Мы верим, что еда не должна быть сложной. Только понятные блюда, приятная атмосфера и внимание к гостям.</p>
+        <a class="underlined-link" href="#contacts">Будем рады знакомству <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section section--wide">
+        <div class="menu-heading">
+          <div>
+            <div class="section-label section-label--light"><span>02</span> / МЕНЮ</div>
+            <p class="eyebrow eyebrow--lime">ВЫБИРАЙТЕ ПО НАСТРОЕНИЮ</p>
+            <h2>Что сегодня<br><em>будет вкусного?</em></h2>
+          </div>
+          <p class="menu-heading__aside">От сытного обеда до небольшого десерта. Здесь можно будет посмотреть актуальное меню и цены.</p>
+        </div>
+
+        <div class="menu-filters" role="group" aria-label="Фильтр меню">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Всё меню</button>
+          <button class="filter" type="button" data-filter="lunch" aria-pressed="false">Обеды</button>
+          <button class="filter" type="button" data-filter="snack" aria-pressed="false">Закуски</button>
+          <button class="filter" type="button" data-filter="drink" aria-pressed="false">Напитки</button>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card" data-category="lunch">
+            <div class="dish-card__image"><img src="assets/dish-soup.svg" alt="Иллюстрация супа дня"><span class="dish-card__badge">ПОПУЛЯРНОЕ</span></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Суп дня</h3><span>от 220 ₽</span></div><p>Тёплый, ароматный и по-домашнему уютный.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+          <article class="dish-card" data-category="lunch">
+            <div class="dish-card__image"><img src="assets/dish-main.svg" alt="Иллюстрация горячего блюда"><span class="dish-card__badge dish-card__badge--light">СЫТНЫЙ ОБЕД</span></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Горячее с гарниром</h3><span>от 340 ₽</span></div><p>Любимое сочетание для хорошего обеда.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+          <article class="dish-card" data-category="snack">
+            <div class="dish-card__image"><img src="assets/dish-salad.svg" alt="Иллюстрация свежего салата"></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Свежий салат</h3><span>от 190 ₽</span></div><p>Лёгкий вариант с овощами и зеленью.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+          <article class="dish-card" data-category="snack">
+            <div class="dish-card__image"><img src="assets/dish-bakery.svg" alt="Иллюстрация свежей выпечки"></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Выпечка дня</h3><span>от 120 ₽</span></div><p>Небольшое удовольствие к обеду или чаю.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+          <article class="dish-card" data-category="drink">
+            <div class="dish-card__image"><img src="assets/dish-coffee.svg" alt="Иллюстрация чашки кофе"></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Кофе</h3><span>от 150 ₽</span></div><p>Пара минут для себя и любимый напиток.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+          <article class="dish-card" data-category="drink">
+            <div class="dish-card__image"><img src="assets/dish-drink.svg" alt="Иллюстрация прохладного напитка"></div>
+            <div class="dish-card__info"><div class="dish-card__top"><h3>Домашний напиток</h3><span>от 100 ₽</span></div><p>Освежающее дополнение к любимому блюду.</p><small>ПРИМЕР ПОЗИЦИИ · ЦЕНА УСЛОВНАЯ</small></div>
+          </article>
+        </div>
+        <p class="menu-footnote">Меню и цены приведены для демонстрации. Перед публикацией заменим их на актуальные данные столовой.</p>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-label"><span>03</span> / НАШ ПОДХОД</div>
+      <div class="features__heading">
+        <p class="eyebrow eyebrow--green">ПРОСТЫЕ ВЕЩИ — САМОЕ ВАЖНОЕ</p>
+        <h2>Хороший обед<br>складывается из <em>мелочей.</em></h2>
+      </div>
+      <div class="feature-list">
+        <article class="feature"><span class="feature__index">01</span><span class="feature__icon" aria-hidden="true">✳</span><h3>Понятный выбор</h3><p>Меню, в котором легко найти что-то по вкусу.</p></article>
+        <article class="feature"><span class="feature__index">02</span><span class="feature__icon" aria-hidden="true">◒</span><h3>Удобно заглянуть</h3><p>Быстро посмотрите информацию перед визитом.</p></article>
+        <article class="feature"><span class="feature__index">03</span><span class="feature__icon" aria-hidden="true">♡</span><h3>Тёплая атмосфера</h3><p>Место, куда приятно возвращаться снова.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div class="contact-section__art"><img src="assets/hero-table.svg" alt="" loading="lazy"></div>
+      <div class="contact-section__copy">
+        <div class="section-label section-label--light"><span>04</span> / КОНТАКТЫ</div>
+        <p class="eyebrow eyebrow--lime">ЗАГЛЯДЫВАЙТЕ В ГОСТИ</p>
+        <h2>До встречи<br><em>за обедом.</em></h2>
+        <p class="contact-section__text">Добавим сюда точный адрес, график работы, телефон и ссылки на официальные страницы — после подтверждения информации.</p>
+        <a class="button button--lime" href="#top">Вернуться наверх <span aria-hidden="true">↑</span></a>
+        <p class="contact-section__note">Все контактные данные на этой демоверсии ожидают подтверждения.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand--footer" href="#top">
+      <span class="brand__symbol" aria-hidden="true">b<span>&</span>v</span>
+      <span class="brand__name">bistro <i>&</i> vkusno<small>СТОЛОВАЯ · КУЛИНАРИЯ</small></span>
+    </a>
+    <p>Вкусно поесть. Хорошо провести время.</p>
+    <a class="footer__top" href="#top">НАВЕРХ ↑</a>
+    <small class="footer__demo">ДЕМОНСТРАЦИОННАЯ ВЕРСИЯ · НЕ ОФИЦИАЛЬНЫЙ САЙТ</small>
+  </footer>
+</body>
+</html>
